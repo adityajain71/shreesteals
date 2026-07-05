@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact &amp; Quote | STEELFORCE PEB</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;family=Source+Sans+3:wght@400;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary": "#5d5f5f",
+                      "error-container": "#ffdad6",
+                      "surface-container": "#f0edec",
+                      "primary-fixed": "#e2e2e2",
+                      "surface-container-high": "#ebe7e7",
+                      "surface-variant": "#e5e2e1",
+                      "on-secondary-container": "#265084",
+                      "surface-dim": "#dcd9d9",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed": "#dfe3e9",
+                      "secondary": "#385f94",
+                      "outline-variant": "#c4c7c8",
+                      "outline": "#747878",
+                      "surface-tint": "#5d5f5f",
+                      "on-primary-fixed": "#1a1c1c",
+                      "background": "#fcf9f8",
+                      "tertiary-fixed-dim": "#c3c7cd",
+                      "on-secondary-fixed-variant": "#1c477b",
+                      "inverse-on-surface": "#f3f0ef",
+                      "on-surface": "#1c1b1b",
+                      "surface": "#fcf9f8",
+                      "on-secondary-fixed": "#001c3b",
+                      "primary-container": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "inverse-primary": "#c6c6c7",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container-highest": "#e5e2e1",
+                      "on-secondary": "#ffffff",
+                      "on-surface-variant": "#444748",
+                      "secondary-fixed-dim": "#a6c8ff",
+                      "on-tertiary-fixed-variant": "#43474c",
+                      "inverse-surface": "#313030",
+                      "surface-bright": "#fcf9f8",
+                      "surface-container-low": "#f6f3f2",
+                      "tertiary-container": "#ffffff",
+                      "secondary-fixed": "#d5e3ff",
+                      "on-primary-fixed-variant": "#454747",
+                      "on-tertiary-fixed": "#171c20",
+                      "tertiary": "#5a5f64",
+                      "secondary-container": "#9dc3fe",
+                      "primary-fixed-dim": "#c6c6c7",
+                      "on-tertiary-container": "#72767c",
+                      "on-error-container": "#93000a",
+                      "on-primary-container": "#747676",
+                      "on-background": "#1c1b1b",
+                      "on-tertiary": "#ffffff",
+                      "on-error": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "max-width": "1440px",
+                      "unit": "8px",
+                      "gutter": "24px",
+                      "margin-mobile": "20px",
+                      "margin-desktop": "64px"
+              },
+              "fontFamily": {
+                      "headline-lg": ["Hanken Grotesk"],
+                      "body-lg": ["\"Source Sans 3\""],
+                      "body-md": ["\"Source Sans 3\""],
+                      "headline-sm": ["Hanken Grotesk"],
+                      "body-sm": ["\"Source Sans 3\""],
+                      "headline-lg-mobile": ["Hanken Grotesk"],
+                      "headline-md": ["Hanken Grotesk"],
+                      "display": ["Hanken Grotesk"],
+                      "label-md": ["JetBrains Mono"],
+                      "label-sm": ["JetBrains Mono"]
+              },
+              "fontSize": {
+                      "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "display": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                      "label-md": ["14px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                      "label-sm": ["12px", {"lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .structural-border { border: 1px solid #1c1b1b; }
+        .blueprint-shadow { box-shadow: 2px 2px 0px 0px #1c1b1b; }
+        .blueprint-shadow-hover:hover { box-shadow: 4px 4px 0px 0px #1c1b1b; transform: translate(-2px, -2px); transition: all 0.2s ease; }
+        .input-focus-ring:focus { outline: none; border-color: #385f94; box-shadow: 0 0 0 2px rgba(56, 95, 148, 0.2); }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface dark:bg-inverse-surface border-b-2 border-on-surface dark:border-outline h-20 transition-all duration-300">
+<div class="flex justify-between items-center h-full px-margin-desktop max-w-max-width mx-auto">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface dark:text-inverse-on-surface tracking-tight">STEELFORCE PEB</span>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors duration-200" href="#">Home</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors duration-200" href="#">Industries</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors duration-200" href="#">Capabilities</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors duration-200" href="#">About</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-secondary dark:text-secondary-fixed border-b-2 border-secondary pb-1 translate-y-0.5 transition-transform" href="#">Contact</a>
+</div>
+<button class="bg-secondary text-on-secondary px-6 py-2 rounded-lg font-label-md uppercase tracking-wider hover:bg-[#2a4a75] transition-colors blueprint-shadow">
+                Request a Quote
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-margin-mobile md:px-margin-desktop max-w-max-width mx-auto">
+<!-- Header Section -->
+<header class="mb-16 border-l-8 border-secondary pl-8">
+<h1 class="font-display text-display uppercase tracking-tight mb-4">Precision Quotes. <br/>Technical Excellence.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                Ready to engineer your vision into a structural reality? Our estimators and technical engineers provide comprehensive PEB solutions for industrial-scale projects.
+            </p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Left Column: Contact & Info -->
+<div class="lg:col-span-5 space-y-12">
+<!-- Office Info Card -->
+<div class="structural-border p-8 bg-surface-container-low blueprint-shadow">
+<div class="mb-8">
+<span class="font-label-sm text-label-sm uppercase text-secondary mb-2 block">HQ &amp; Engineering Center</span>
+<h2 class="font-headline-sm text-headline-sm mb-4">SteelForce Headquarters</h2>
+<div class="space-y-4 font-body-md text-body-md">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+<p>1250 Industrial Way, Suite 400<br/>Structural District, Chicago, IL 60601</p>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">call</span>
+<p>+1 (800) 555-STEEL</p>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">mail</span>
+<p>engineering@steelforcepeb.com</p>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-outline-variant">
+<span class="font-label-sm text-label-sm uppercase text-secondary mb-2 block">Fabrication Facility</span>
+<h2 class="font-headline-sm text-headline-sm mb-4">Factory &amp; Logistics</h2>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary">precision_manufacturing</span>
+<p>88 Forge Road, Industrial Park East<br/>Gary, IN 46402</p>
+</div>
+</div>
+<div class="mt-8 pt-8 border-t border-outline-variant">
+<div class="flex justify-between items-center">
+<div>
+<h3 class="font-label-md text-label-md uppercase font-bold mb-2">Operating Hours</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Mon – Fri: 08:00 – 18:00 CST</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sat: 09:00 – 13:00 (Dispatch Only)</p>
+</div>
+<div class="bg-secondary-container p-4 structural-border">
+<span class="material-symbols-outlined text-on-secondary-container" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Map Placeholder -->
+<div class="structural-border h-[400px] relative overflow-hidden bg-surface-container-high group blueprint-shadow">
+<div class="absolute inset-0 bg-gray-200 grayscale contrast-125 opacity-40 mix-blend-multiply transition-all group-hover:grayscale-0 group-hover:opacity-100" data-alt="A clean, minimalist high-contrast digital map interface showing an industrial district with sharp black architectural lines and deep blue water bodies. The map is presented in a modern, technical light-mode style with subtle grid overlays, mirroring a CAD blueprint aesthetic. The mood is precise, professional, and navigation-focused." data-location="Chicago" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDMqCoAJb0Opd_qyz9w_7W2bDkj--rVwLrfo9L0nZBZOCaNSTk21yMdYRCZP1ufFDEKxrcdNq-FXf7ybbNsGut4Eyq5GLmxt9MIQbIYzUr2jrarnod5T743ai5Uqcl8T2OUay0PjqGzXiwSuvMdVG3DYNlQ-1pU-JyYZki_tPM33LF3S3ids_HN-j2OtrPBkcJ7c5T9y8U4dtvSZ5B8vj4hs0imcCSRuuq8ZEe1e3Uqe2BMond32yAw')">
+</div>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="bg-secondary text-on-secondary px-4 py-2 structural-border font-label-md flex items-center gap-2">
+<span class="material-symbols-outlined">push_pin</span>
+                            STEELFORCE HQ
+                        </div>
+</div>
+</div>
+<!-- Certification Badges -->
+<div class="grid grid-cols-3 gap-4">
+<div class="structural-border p-4 flex flex-col items-center justify-center text-center bg-white">
+<img class="h-12 w-auto mb-2" data-alt="A professional engineering certification seal with the text AISC Quality Certified, rendered in a crisp, vector-like industrial style. High contrast navy and white tones with geometric precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1Z2IKUjrjrzfUQ24V7HaZCdkrrZgVXDEClLRF7Kh_k9HkAw7pyfoW1YLpMlGvbS6RsyFBU36EgotfV1oPp9rpN0TBzb5LewovOP62CA4YUKMVHZeT6YWYA-CN35gYzP2cCQH1uZABhuu_9G-cPb9TNEwyr6FRZc1yByryJOTmLUk6Ijds6lGbDABYLF86Z6yO8SFNBbjAd0YPoftuctNFvPIv3sbkpcSUKtfAQkihddqzDKNgIESE"/>
+<span class="font-label-sm text-label-sm leading-tight">AISC<br/>Certified</span>
+</div>
+<div class="structural-border p-4 flex flex-col items-center justify-center text-center bg-white">
+<img class="h-12 w-auto mb-2" data-alt="A technical ISO 9001 certification badge with sharp edges and clear typography, styled to match a modern industrial brand identity. Deep blue and metallic silver accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHX7iNiYwJ99JkkLFQ9Qq9sSUfe1Hr38EEbexKrE9QSI9J-kwqKIsR8ePE0fkbefxYSjC1pBDwyfjqKm8hiYJNqsAti_iZVlC470L6WSSog8ptlmbnzzrgGXRFCgf4s7qsOSOliY4vn8lqlbmNzmk5DKIeDVCi2-jrxtNUUksb0C1bwD_Y3sr8oWKpp89wmXe110sA_U3zlr61fFX3cwKOSAak5q9QZjzX50disS-bPqg7l-432zSe"/>
+<span class="font-label-sm text-label-sm leading-tight">ISO 9001<br/>2015</span>
+</div>
+<div class="structural-border p-4 flex flex-col items-center justify-center text-center bg-white">
+<img class="h-12 w-auto mb-2" data-alt="A green building certification LEED Gold emblem rendered in a flat, modern architectural style. Clean lines, minimalist aesthetic, and authoritative engineering feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAI9KJnp18lg5kY47J8SAHqM1tm3utVBtPHMJx0RnE_7ZkKQDhxjuOXpbyEvIVp_EHx14iTrNu2DXd3sILPB4Y2DZkVMawbBst8cl9_TX1jDWHmLvfg6j9tzt6xplAd3MAAP2E3x5TAKT2tFSUpj_48JKnWE35hGCVQZ__UAjdwiOvTs0XOA_RBEc1nmj3KAs-0Ni9JeOsHmAs15_EosgkabhJ4tIh2YUKDz9nX3fPuBzmbfwbq-DLf"/>
+<span class="font-label-sm text-label-sm leading-tight">LEED<br/>Partner</span>
+</div>
+</div>
+</div>
+<!-- Right Column: Quote Form -->
+<div class="lg:col-span-7">
+<div class="structural-border p-8 md:p-12 bg-white blueprint-shadow relative overflow-hidden">
+<!-- Progress/Trust Banner -->
+<div class="absolute top-0 right-0 bg-secondary text-on-secondary px-6 py-2 font-label-sm uppercase tracking-widest">
+                        24-Hour Response Guarantee
+                    </div>
+<div class="mb-12">
+<h2 class="font-headline-md text-headline-md mb-2">Technical Quote Request</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Please provide your project specifications below. For urgent structural inquiries, call our direct line.</p>
+</div>
+<form action="#" class="space-y-8" enctype="multipart/form-data" method="POST">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Name -->
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-on-surface" for="full_name">Full Name *</label>
+<input class="structural-border p-3 font-body-md input-focus-ring bg-surface-container-lowest" id="full_name" name="full_name" placeholder="John Doe" required="" type="text"/>
+</div>
+<!-- Company -->
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-on-surface" for="company">Company Name *</label>
+<input class="structural-border p-3 font-body-md input-focus-ring bg-surface-container-lowest" id="company" name="company" placeholder="Industrial Solutions Inc." required="" type="text"/>
+</div>
+<!-- Email -->
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-on-surface" for="email">Email Address *</label>
+<input class="structural-border p-3 font-body-md input-focus-ring bg-surface-container-lowest" id="email" name="email" placeholder="engineering@company.com" required="" type="email"/>
+</div>
+<!-- Phone -->
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-on-surface" for="phone">Phone Number *</label>
+<input class="structural-border p-3 font-body-md input-focus-ring bg-surface-container-lowest" id="phone" name="phone" placeholder="+1 (555) 000-0000" required="" type="tel"/>
+</div>
+</div>
+<!-- Sector Selection -->
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-on-surface" for="sector">Industry Sector *</label>
+<select class="structural-border p-3 font-body-md input-focus-ring bg-surface-container-lowest appearance-none" id="sector" name="sector" required="">
+<option disabled="" selected="" value="">Select Industry Sector</option>
+<option value="logistics">Logistics &amp; Warehousing</option>
+<option value="manufacturing">Heavy Manufacturing</option>
+<option value="agriculture">Agri-Structures</option>
+<option value="aviation">Aviation &amp; Hangars</option>
+<option value="commercial">Commercial Mixed-Use</option>
+</select>
+</div>
+<!-- Project Details -->
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-on-surface" for="details">Project Details &amp; Scope *</label>
+<textarea class="structural-border p-3 font-body-md input-focus-ring bg-surface-container-lowest" id="details" name="details" placeholder="Describe spans, height requirements, and site location..." required="" rows="5"></textarea>
+</div>
+<!-- File Upload -->
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md uppercase tracking-wider text-on-surface">Technical Drawings (PDF/CAD)</label>
+<div class="structural-border border-dashed p-8 bg-surface-container-low flex flex-col items-center justify-center text-center hover:bg-surface-container transition-colors cursor-pointer" id="dropzone">
+<span class="material-symbols-outlined text-4xl text-secondary mb-2">upload_file</span>
+<p class="font-body-md text-body-md">Drag and drop files or <span class="text-secondary font-bold">Browse</span></p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-2">Maximum file size: 25MB (PDF, DWG, DXF)</p>
+<input class="hidden" id="file_upload" multiple="" name="file_upload" type="file"/>
+</div>
+</div>
+<!-- Submission Area -->
+<div class="pt-8 border-t border-outline-variant flex flex-col md:flex-row items-center gap-8">
+<button class="w-full md:w-auto bg-secondary text-on-secondary px-10 py-4 font-headline-sm uppercase tracking-widest blueprint-shadow blueprint-shadow-hover flex items-center justify-center gap-3 active:translate-y-1 transition-transform" type="submit">
+                                Submit Quote Request
+                                <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-green-600" style="font-variation-settings: 'FILL' 1;">shield_lock</span>
+<p class="font-body-sm text-body-sm">Your data is encrypted and handled according to our secure engineering protocols.</p>
+</div>
+</div>
+</form>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-inverse-surface dark:bg-surface-container-lowest w-full py-16 border-t-4 border-secondary mt-24">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-max-width mx-auto">
+<div class="md:col-span-2">
+<span class="font-headline-sm text-headline-sm text-surface-bright mb-4 block">STEELFORCE FABRICATION</span>
+<p class="font-body-sm text-body-sm text-surface-variant max-w-sm mb-8">
+                    Setting the standard in Pre-Engineered Building systems. Precision-crafted components for the world's most demanding industrial environments.
+                </p>
+<div class="flex gap-4">
+<a class="text-surface-variant hover:text-surface-bright transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-surface-variant hover:text-surface-bright transition-colors" href="#"><span class="material-symbols-outlined">hub</span></a>
+<a class="text-surface-variant hover:text-surface-bright transition-colors" href="#"><span class="material-symbols-outlined">settings_input_component</span></a>
+</div>
+</div>
+<div>
+<h4 class="font-label-md text-label-md uppercase text-secondary-fixed mb-6">Explore</h4>
+<ul class="space-y-4">
+<li><a class="font-body-sm text-body-sm text-surface-variant hover:text-surface-bright underline decoration-secondary underline-offset-4" href="#">Privacy Policy</a></li>
+<li><a class="font-body-sm text-body-sm text-surface-variant hover:text-surface-bright underline decoration-secondary underline-offset-4" href="#">Terms of Service</a></li>
+<li><a class="font-body-sm text-body-sm text-surface-variant hover:text-surface-bright underline decoration-secondary underline-offset-4" href="#">Site Map</a></li>
+<li><a class="font-body-sm text-body-sm text-surface-variant hover:text-surface-bright underline decoration-secondary underline-offset-4" href="#">Careers</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md uppercase text-secondary-fixed mb-6">Contact</h4>
+<p class="font-body-sm text-body-sm text-surface-variant">
+                    1250 Industrial Way<br/>
+                    Chicago, IL 60601<br/>
+                    T: +1 (800) 555-STEEL<br/>
+                    E: info@steelforce.com
+                </p>
+</div>
+</div>
+<div class="mt-16 pt-8 border-t border-outline px-margin-desktop max-w-max-width mx-auto">
+<p class="font-body-sm text-body-sm text-surface-variant">© 2024 SteelForce Fabrication. All rights reserved. Precision Engineering for Industrial Excellence.</p>
+</div>
+</footer>
+<script>
+        // Dropzone interaction
+        const dropzone = document.getElementById('dropzone');
+        const fileInput = document.getElementById('file_upload');
+
+        dropzone.addEventListener('click', () => fileInput.click());
+
+        dropzone.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            dropzone.classList.add('bg-secondary-container');
+        });
+
+        dropzone.addEventListener('dragleave', () => {
+            dropzone.classList.remove('bg-secondary-container');
+        });
+
+        dropzone.addEventListener('drop', (e) => {
+            e.preventDefault();
+            dropzone.classList.remove('bg-secondary-container');
+            const files = e.dataTransfer.files;
+            if (files.length > 0) {
+                fileInput.files = files;
+                alert(`${files.length} file(s) selected for structural review.`);
+            }
+        });
+
+        fileInput.addEventListener('change', () => {
+            if (fileInput.files.length > 0) {
+                alert(`${fileInput.files.length} file(s) ready for upload.`);
+            }
+        });
+
+        // Simple scroll effect for navbar
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-md');
+                nav.classList.add('h-16');
+                nav.classList.remove('h-20');
+            } else {
+                nav.classList.remove('shadow-md');
+                nav.classList.add('h-20');
+                nav.classList.remove('h-16');
+            }
+        });
+    </script>
+</body></html>

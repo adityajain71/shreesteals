@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Manufacturing Capabilities | STEELFORCE PEB</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;family=Source+Sans+3:wght@400;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#5d5f5f",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#f0edec",
+                        "primary-fixed": "#e2e2e2",
+                        "surface-container-high": "#ebe7e7",
+                        "surface-variant": "#e5e2e1",
+                        "on-secondary-container": "#265084",
+                        "surface-dim": "#dcd9d9",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#dfe3e9",
+                        "secondary": "#385f94",
+                        "outline-variant": "#c4c7c8",
+                        "outline": "#747878",
+                        "surface-tint": "#5d5f5f",
+                        "on-primary-fixed": "#1a1c1c",
+                        "background": "#fcf9f8",
+                        "tertiary-fixed-dim": "#c3c7cd",
+                        "on-secondary-fixed-variant": "#1c477b",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-surface": "#1c1b1b",
+                        "surface": "#fcf9f8",
+                        "on-secondary-fixed": "#001c3b",
+                        "primary-container": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#c6c6c7",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-secondary": "#ffffff",
+                        "on-surface-variant": "#444748",
+                        "secondary-fixed-dim": "#a6c8ff",
+                        "on-tertiary-fixed-variant": "#43474c",
+                        "inverse-surface": "#313030",
+                        "surface-bright": "#fcf9f8",
+                        "surface-container-low": "#f6f3f2",
+                        "tertiary-container": "#ffffff",
+                        "secondary-fixed": "#d5e3ff",
+                        "on-primary-fixed-variant": "#454747",
+                        "on-tertiary-fixed": "#171c20",
+                        "tertiary": "#5a5f64",
+                        "secondary-container": "#9dc3fe",
+                        "primary-fixed-dim": "#c6c6c7",
+                        "on-tertiary-container": "#72767c",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#747676",
+                        "on-background": "#1c1b1b",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "max-width": "1440px",
+                        "unit": "8px",
+                        "gutter": "24px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Hanken Grotesk"],
+                        "body-lg": ["\"Source Sans 3\""],
+                        "body-md": ["\"Source Sans 3\""],
+                        "headline-sm": ["Hanken Grotesk"],
+                        "body-sm": ["\"Source Sans 3\""],
+                        "headline-lg-mobile": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "display": ["Hanken Grotesk"],
+                        "label-md": ["JetBrains Mono"],
+                        "label-sm": ["JetBrains Mono"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "display": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "label-md": ["14px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "label-sm": ["12px", {"lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .blueprint-offset {
+            box-shadow: 4px 4px 0px 0px #1c1b1b;
+        }
+        .technical-border {
+            border: 1px solid #1c1b1b;
+        }
+        .header-gradient {
+            background: linear-gradient(to right, #fcf9f8, #f0edec);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-surface border-b-2 border-on-surface">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-max-width mx-auto">
+<div class="font-headline-sm text-headline-sm font-bold text-on-surface">STEELFORCE PEB</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-secondary" href="#">Home</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-secondary" href="#">Industries</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-secondary border-b-2 border-secondary pb-1" href="#">Capabilities</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-secondary" href="#">About</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-secondary" href="#">Contact</a>
+<button class="bg-secondary text-on-secondary px-6 py-2 rounded-lg font-label-md uppercase tracking-wider hover:bg-on-secondary-container transition-colors">Request a Quote</button>
+</div>
+<button class="md:hidden material-symbols-outlined text-on-surface">menu</button>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<header class="py-24 px-margin-desktop max-w-max-width mx-auto border-b-2 border-on-surface">
+<div class="max-w-4xl">
+<span class="font-label-md text-label-md uppercase text-secondary tracking-widest mb-4 block">Precision Engineering &amp; Fabrication</span>
+<h1 class="font-display text-display text-on-surface mb-8">Manufacturing Capabilities</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                    Our state-of-the-art facility is equipped with industrial-grade machinery and managed by expert engineers to deliver structural steel components that exceed global standards.
+                </p>
+</div>
+</header>
+<!-- Primary Capabilities Grid -->
+<section class="py-24 px-margin-desktop max-w-max-width mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Blasting Card -->
+<div class="technical-border bg-surface-container-low overflow-hidden flex flex-col group hover:blueprint-offset transition-all duration-300">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A high-tech industrial automatic shot blasting machine in a clean, brightly lit manufacturing plant. Steel beams are moving through the machine, surrounded by mechanical components and safety sensors. The lighting is crisp and cool, emphasizing the metallic textures and the precision of the heavy-duty machinery. The overall aesthetic is professional, industrial, and focused on technical excellence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiqK0vmHjf6rR9E2h0ddM-2mEzGRC3qPAbepmzA2p2xsDgxWxcxZyqiQfhvuR_qWgvP3vyFCm29tPHRe_bS_SltUIKEu1saeMC1DLUC5tQY9P46DCEdyOdCV0TdXy1KyAsgkVBFdR6Hhs_xiKiUcVBpmk0miBExAR11-RLqv18lr3ExAxr3TZY4miJamU8RRxeKNhQz4i6BzkqAfTtqNKsXO-kkWmchYpqyJ_3hc39KWDq3mdWvg27"/>
+<div class="absolute top-4 left-4 bg-secondary text-white px-3 py-1 font-label-sm uppercase">Process 01</div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<h3 class="font-headline-sm text-headline-sm mb-4 uppercase">Automatic Blasting</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">
+                            Utilizing high-velocity centrifugal wheel blasting to remove mill scale and rust, ensuring a surface profile of SA 2.5 for maximum coating adhesion.
+                        </p>
+<div class="border-t border-outline-variant pt-6">
+<span class="font-label-sm text-label-sm uppercase text-secondary block mb-2">Quality Standards</span>
+<ul class="space-y-2">
+<li class="flex items-center gap-2 font-body-sm"><span class="material-symbols-outlined text-[16px]">check_circle</span> ISO 8501-1 Preparation</li>
+<li class="flex items-center gap-2 font-body-sm"><span class="material-symbols-outlined text-[16px]">check_circle</span> Profile Depth Monitoring</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Painting Card -->
+<div class="technical-border bg-surface-container-low overflow-hidden flex flex-col group hover:blueprint-offset transition-all duration-300">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="An industrial spray painting booth with controlled environmental systems. A professional technician in protective gear is applying a uniform coat of blue primer to a large structural steel column. The atmosphere is sterile and well-ventilated, with bright overhead LED lighting reflecting off the wet metallic surfaces. The color palette features steel greys and deep industrial blues." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_VSfHV6UbAFCGe0nmRe_SXLKlCvBM-nZNsqUz6Wegb7rE-I2NR25YgNfeLV664NK4FvQ7vqmagPi-vjARFWSt7BLi888KhDdRIGxCZw6Ygz5zmFs8m6yztFIjumwD6urbTx1BnnJ08a3KETQwImnLW1NCAWxHfvzkKoTSFkQmIoatKpFU4VSELv7c934Jx9YXsmshCw5wajl6JN4TB1bkff2wUG_KEjqBGSNkLXZR6R2u3WBpOFqB"/>
+<div class="absolute top-4 left-4 bg-secondary text-white px-3 py-1 font-label-sm uppercase">Process 02</div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<h3 class="font-headline-sm text-headline-sm mb-4 uppercase">Industrial Coating</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">
+                            Environmentally controlled painting bays equipped with airless spray systems for multi-coat applications including epoxy, PU, and fire-retardant coatings.
+                        </p>
+<div class="border-t border-outline-variant pt-6">
+<span class="font-label-sm text-label-sm uppercase text-secondary block mb-2">Quality Standards</span>
+<ul class="space-y-2">
+<li class="flex items-center gap-2 font-body-sm"><span class="material-symbols-outlined text-[16px]">check_circle</span> DFT (Dry Film Thickness) Gauge</li>
+<li class="flex items-center gap-2 font-body-sm"><span class="material-symbols-outlined text-[16px]">check_circle</span> ASTM D4541 Adhesion Testing</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Fabrication Card -->
+<div class="technical-border bg-surface-container-low overflow-hidden flex flex-col group hover:blueprint-offset transition-all duration-300">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Heavy-duty robotic welding arms and CNC plasma cutters working on a massive steel framework. Intense blue sparks illuminate the dark, industrial fabrication hall. The composition is dynamic and asymmetrical, highlighting the precision of the automated tools. The style is modern industrial, emphasizing heavy-duty construction and rigorous engineering standards." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5SwsVFFlymMBocJkWiZUnD8ejLWCsjh_DZ_T5Eook4UCR-O18REMeBWYfoxqcmVny1dramo_-9aT98EdQpmoiu5QwC7-mrqcp3ssEoiEA7ddtM0rgMSYnwhAthzwHnFtTbbgpBfOTjPmcwqSggRr2peJsy7w8iFoHUzugEYk4z9t9IM50C-agLjKg1WlQsW4l_YxzOfvvVKBhte3_v5GS1lneNJBES7aAhYTblOvkTuFq20NHESZJ"/>
+<div class="absolute top-4 left-4 bg-secondary text-white px-3 py-1 font-label-sm uppercase">Process 03</div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<h3 class="font-headline-sm text-headline-sm mb-4 uppercase">General Fabrication</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">
+                            Full-scale structural assembly including CNC cutting, sub-merged arc welding (SAW), and precision drilling for complex PEB components.
+                        </p>
+<div class="border-t border-outline-variant pt-6">
+<span class="font-label-sm text-label-sm uppercase text-secondary block mb-2">Quality Standards</span>
+<ul class="space-y-2">
+<li class="flex items-center gap-2 font-body-sm"><span class="material-symbols-outlined text-[16px]">check_circle</span> AWS D1.1 Welding Codes</li>
+<li class="flex items-center gap-2 font-body-sm"><span class="material-symbols-outlined text-[16px]">check_circle</span> Ultrasonic NDT Testing</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Facility Highlights & Certifications -->
+<section class="bg-surface-container py-24 border-y-2 border-on-surface">
+<div class="px-margin-desktop max-w-max-width mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+<div>
+<h2 class="font-headline-md text-headline-md mb-8 uppercase">Facility Highlights</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="bg-surface p-6 technical-border">
+<div class="material-symbols-outlined text-secondary mb-4">factory</div>
+<h4 class="font-headline-sm text-[18px] mb-2">50,000 SQFT</h4>
+<p class="font-body-sm text-on-surface-variant">Dedicated production floor with optimized material flow.</p>
+</div>
+<div class="bg-surface p-6 technical-border">
+<div class="material-symbols-outlined text-secondary mb-4">precision_manufacturing</div>
+<h4 class="font-headline-sm text-[18px] mb-2">CNC Precision</h4>
+<p class="font-body-sm text-on-surface-variant">Automated drilling and cutting for 0.5mm tolerance.</p>
+</div>
+<div class="bg-surface p-6 technical-border">
+<div class="material-symbols-outlined text-secondary mb-4">bolt</div>
+<h4 class="font-headline-sm text-[18px] mb-2">30,000 TPA</h4>
+<p class="font-body-sm text-on-surface-variant">Annual production capacity for large-scale infrastructure.</p>
+</div>
+<div class="bg-surface p-6 technical-border">
+<div class="material-symbols-outlined text-secondary mb-4">verified_user</div>
+<h4 class="font-headline-sm text-[18px] mb-2">In-House Lab</h4>
+<p class="font-body-sm text-on-surface-variant">Chemical and mechanical testing facilities.</p>
+</div>
+</div>
+</div>
+<div class="space-y-8">
+<h2 class="font-headline-md text-headline-md mb-8 uppercase">Certifications</h2>
+<div class="space-y-4">
+<div class="flex items-center gap-6 p-6 bg-surface technical-border">
+<div class="w-20 h-20 bg-surface-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[40px] text-secondary" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md uppercase mb-1">ISO 9001:2015</h4>
+<p class="font-body-sm text-on-surface-variant">Quality Management Systems ensuring consistent production excellence across all fabrication lines.</p>
+</div>
+</div>
+<div class="flex items-center gap-6 p-6 bg-surface technical-border">
+<div class="w-20 h-20 bg-surface-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[40px] text-secondary" style="font-variation-settings: 'FILL' 1;">architecture</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md uppercase mb-1">ASME Section VIII</h4>
+<p class="font-body-sm text-on-surface-variant">Accredited for the design, fabrication, and inspection of specialized pressure components and structures.</p>
+</div>
+</div>
+<div class="flex items-center gap-6 p-6 bg-surface technical-border">
+<div class="w-20 h-20 bg-surface-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[40px] text-secondary" style="font-variation-settings: 'FILL' 1;">security</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md uppercase mb-1">ISO 45001</h4>
+<p class="font-body-sm text-on-surface-variant">Occupational Health and Safety management systems for a high-risk heavy industrial environment.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Technical Data Table -->
+<section class="py-24 px-margin-desktop max-w-max-width mx-auto">
+<h2 class="font-headline-md text-headline-md mb-12 uppercase">Technical Specifications</h2>
+<div class="overflow-x-auto technical-border">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-secondary text-on-secondary">
+<th class="p-4 font-label-md uppercase border-r border-white/20">Machine Category</th>
+<th class="p-4 font-label-md uppercase border-r border-white/20">Technical Spec</th>
+<th class="p-4 font-label-md uppercase">Application</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-on-surface">
+<tr class="bg-surface hover:bg-surface-container-low transition-colors">
+<td class="p-4 font-body-md border-r border-outline-variant">H-Beam Welding Line</td>
+<td class="p-4 font-body-md border-r border-outline-variant">Submerged Arc (SAW) / 1500mm depth</td>
+<td class="p-4 font-body-md">Primary Structural Members</td>
+</tr>
+<tr class="bg-surface hover:bg-surface-container-low transition-colors">
+<td class="p-4 font-body-md border-r border-outline-variant">CNC Plasma Cutting</td>
+<td class="p-4 font-body-md border-r border-outline-variant">Hypertherm High Definition / 50mm Mild Steel</td>
+<td class="p-4 font-body-md">Connection Plates &amp; Complex Geometries</td>
+</tr>
+<tr class="bg-surface hover:bg-surface-container-low transition-colors">
+<td class="p-4 font-body-md border-r border-outline-variant">Plate Bending</td>
+<td class="p-4 font-body-md border-r border-outline-variant">300-Ton Hydraulic Press / 6m Width</td>
+<td class="p-4 font-body-md">Cold Formed Channels &amp; Custom Profiles</td>
+</tr>
+<tr class="bg-surface hover:bg-surface-container-low transition-colors">
+<td class="p-4 font-body-md border-r border-outline-variant">Purlin Line</td>
+<td class="p-4 font-body-md border-r border-outline-variant">Automatic C/Z Interchangeable / 3.0mm thickness</td>
+<td class="p-4 font-body-md">Secondary Roof &amp; Wall Framing</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="bg-inverse-surface py-24">
+<div class="px-margin-desktop max-w-max-width mx-auto text-center">
+<h2 class="font-display text-headline-lg text-surface-bright mb-6 uppercase">Ready to Start Your Project?</h2>
+<p class="font-body-lg text-surface-variant max-w-2xl mx-auto mb-10">
+                    Consult with our technical engineers to discuss your structural requirements and get a detailed quote for your fabrication needs.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-secondary text-on-secondary px-8 py-4 font-label-md uppercase tracking-wider rounded hover:brightness-110 active:translate-y-0.5 transition-all">Request Technical Quote</button>
+<button class="bg-transparent border-2 border-surface-bright text-surface-bright px-8 py-4 font-label-md uppercase tracking-wider rounded hover:bg-surface-bright hover:text-inverse-surface transition-all">Download Brochure</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-inverse-surface w-full py-16 border-t-4 border-secondary">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-max-width mx-auto">
+<div class="col-span-1 md:col-span-1">
+<span class="font-headline-sm text-headline-sm text-surface-bright mb-4 block">STEELFORCE</span>
+<p class="font-body-sm text-surface-variant">Precision Engineering for Industrial Excellence. Building the backbone of global infrastructure.</p>
+</div>
+<div>
+<h5 class="font-label-md text-surface-bright mb-4 uppercase">Capabilities</h5>
+<ul class="space-y-2">
+<li><a class="font-body-sm text-surface-variant hover:text-surface-bright underline-offset-4 hover:underline transition-all" href="#">Automatic Blasting</a></li>
+<li><a class="font-body-sm text-surface-variant hover:text-surface-bright underline-offset-4 hover:underline transition-all" href="#">Industrial Painting</a></li>
+<li><a class="font-body-sm text-surface-variant hover:text-surface-bright underline-offset-4 hover:underline transition-all" href="#">CNC Fabrication</a></li>
+<li><a class="font-body-sm text-surface-variant hover:text-surface-bright underline-offset-4 hover:underline transition-all" href="#">Assembly</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-md text-surface-bright mb-4 uppercase">Company</h5>
+<ul class="space-y-2">
+<li><a class="font-body-sm text-surface-variant hover:text-surface-bright underline-offset-4 hover:underline transition-all" href="#">About Us</a></li>
+<li><a class="font-body-sm text-surface-variant hover:text-surface-bright underline-offset-4 hover:underline transition-all" href="#">Careers</a></li>
+<li><a class="font-body-sm text-surface-variant hover:text-surface-bright underline-offset-4 hover:underline transition-all" href="#">Projects</a></li>
+<li><a class="font-body-sm text-surface-variant hover:text-surface-bright underline-offset-4 hover:underline transition-all" href="#">Site Map</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-md text-surface-bright mb-4 uppercase">Contact</h5>
+<p class="font-body-sm text-surface-variant mb-4">Engineering Hub, Sector 45<br/>Industrial Zone, 56001</p>
+<a class="font-label-sm text-secondary-fixed hover:underline" href="mailto:info@steelforce.com">info@steelforce.com</a>
+</div>
+</div>
+<div class="mt-16 px-margin-desktop max-w-max-width mx-auto pt-8 border-t border-outline-variant/30 flex flex-col md:flex-row justify-between items-center gap-4">
+<span class="font-body-sm text-surface-variant">© 2024 SteelForce Fabrication. All rights reserved. Precision Engineering for Industrial Excellence.</span>
+<div class="flex gap-6">
+<a class="font-body-sm text-surface-variant hover:text-surface-bright" href="#">Privacy Policy</a>
+<a class="font-body-sm text-surface-variant hover:text-surface-bright" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interactions for buttons and hover states
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('mousedown', () => {
+                button.classList.add('scale-95');
+            });
+            button.addEventListener('mouseup', () => {
+                button.classList.remove('scale-95');
+            });
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.technical-border').forEach(el => {
+            el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+            observer.observe(el);
+        });
+    </script>
+</body></html>

@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SteelForce PEB | Industrial Excellence &amp; Fabrication</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;family=Source+Sans+3:wght@400;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#5d5f5f",
+                    "error-container": "#ffdad6",
+                    "surface-container": "#f0edec",
+                    "primary-fixed": "#e2e2e2",
+                    "surface-container-high": "#ebe7e7",
+                    "surface-variant": "#e5e2e1",
+                    "on-secondary-container": "#265084",
+                    "surface-dim": "#dcd9d9",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed": "#dfe3e9",
+                    "secondary": "#385f94",
+                    "outline-variant": "#c4c7c8",
+                    "outline": "#747878",
+                    "surface-tint": "#5d5f5f",
+                    "on-primary-fixed": "#1a1c1c",
+                    "background": "#fcf9f8",
+                    "tertiary-fixed-dim": "#c3c7cd",
+                    "on-secondary-fixed-variant": "#1c477b",
+                    "inverse-on-surface": "#f3f0ef",
+                    "on-surface": "#1c1b1b",
+                    "surface": "#fcf9f8",
+                    "on-secondary-fixed": "#001c3b",
+                    "primary-container": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "inverse-primary": "#c6c6c7",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-highest": "#e5e2e1",
+                    "on-secondary": "#ffffff",
+                    "on-surface-variant": "#444748",
+                    "secondary-fixed-dim": "#a6c8ff",
+                    "on-tertiary-fixed-variant": "#43474c",
+                    "inverse-surface": "#313030",
+                    "surface-bright": "#fcf9f8",
+                    "surface-container-low": "#f6f3f2",
+                    "tertiary-container": "#ffffff",
+                    "secondary-fixed": "#d5e3ff",
+                    "on-primary-fixed-variant": "#454747",
+                    "on-tertiary-fixed": "#171c20",
+                    "tertiary": "#5a5f64",
+                    "secondary-container": "#9dc3fe",
+                    "primary-fixed-dim": "#c6c6c7",
+                    "on-tertiary-container": "#72767c",
+                    "on-error-container": "#93000a",
+                    "on-primary-container": "#747676",
+                    "on-background": "#1c1b1b",
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "industrial-blue": "#0B3C6F",
+                    "near-black": "#111111"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "max-width": "1440px",
+                    "unit": "8px",
+                    "gutter": "24px",
+                    "margin-mobile": "20px",
+                    "margin-desktop": "64px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Hanken Grotesk"],
+                    "body-lg": ["\"Source Sans 3\""],
+                    "body-md": ["\"Source Sans 3\""],
+                    "headline-sm": ["Hanken Grotesk"],
+                    "body-sm": ["\"Source Sans 3\""],
+                    "headline-lg-mobile": ["Hanken Grotesk"],
+                    "headline-md": ["Hanken Grotesk"],
+                    "display": ["Hanken Grotesk"],
+                    "label-md": ["JetBrains Mono"],
+                    "label-sm": ["JetBrains Mono"]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            animation: marquee 40s linear infinite;
+        }
+        .animate-marquee:hover {
+            animation-play-state: paused;
+        }
+        .structural-border {
+            border: 1px solid #111111;
+        }
+        .blueprint-shadow {
+            box-shadow: 4px 4px 0px #111111;
+        }
+        .blueprint-shadow:active {
+            transform: translate(2px, 2px);
+            box-shadow: 2px 2px 0px #111111;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface border-b-2 border-on-surface">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-max-width mx-auto">
+<div class="font-headline-sm text-headline-sm font-bold text-on-surface uppercase tracking-tighter">
+                STEELFORCE PEB
+            </div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md uppercase tracking-wider text-secondary border-b-2 border-secondary pb-1 translate-y-0.5 transition-transform" href="#">Home</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Industries</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Capabilities</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">About</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Contact</a>
+</nav>
+<button class="bg-industrial-blue text-white px-6 py-3 rounded-lg font-label-md uppercase tracking-widest blueprint-shadow transition-all">
+                Request a Quote
+            </button>
+</div>
+</header>
+<main class="mt-20">
+<!-- Hero Section: Horizontal Marquee -->
+<section class="relative overflow-hidden bg-near-black py-12 border-b-2 border-near-black">
+<div class="flex animate-marquee whitespace-nowrap">
+<!-- Group 1 -->
+<div class="flex gap-4 px-2">
+<div class="relative group w-[450px] h-[500px] flex-shrink-0 structural-border">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A wide angle photograph of a massive pre-engineered building steel frame under construction. The structure shows clean lines and precise engineering with a bright daylight sky in the background. The industrial atmosphere is professional and high-contrast, featuring deep blue shadows and metallic highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHkAh9JeVWVMd-AN-WKK6x28DNHsZkMsRznFjcm2eEuAxSYmZEtOAnS8XbAoeIq02BG9LL3G8eYd-OrCtaogMSoq6rzbyqhDflFCFDfoK-C0ZJYKHUF5mwB2bdWxlOPPVLMPBoUb6KhjjD3aZdIBSbBGcwlu4jBsoH6fjNhiecr7kBRXxJEyrhn4JdZOc0YR1gq_kz4YMhU_IahRzNFA9cCuEJyx41672-2Y0ig8EvWrLnNrbD8mQp"/>
+<div class="absolute inset-0 bg-industrial-blue/0 group-hover:bg-industrial-blue/60 transition-all duration-300 flex items-end p-8">
+<span class="text-white font-headline-md opacity-0 group-hover:opacity-100 transition-opacity">Pre-Engineered Buildings</span>
+</div>
+</div>
+<div class="relative group w-[450px] h-[500px] flex-shrink-0 structural-border">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="Close up of a heavy-duty railway coach chassis made of fabricated steel. The lighting is dramatic and focused on the weld points and structural integrity. The scene is set in a modern manufacturing facility with a clean, industrial aesthetic and a palette of steel grey and industrial blue." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDkvAkdRf6BGfNbwG17El9Y-ncWoY0rzPzampkqGHrgpIuDNhU0kXIZ-z8S7DvK7GBSr2ToMi0FJepQF6i-aJd0EIsM3s03c6iyTMS8Q1Qggdrtoj435CGJsqLy10NHXrdTVbNTqCxhEHPvfM6kSl7-aZxf3bUpmBqQ-uryIrvVKc1iQ4LcwI6rYPfx-FzvoiNkOSnM6HEleVSwcareHUXlSX-R0Zuwy1P5HbZ0UCrqWT829jmQbLN"/>
+<div class="absolute inset-0 bg-industrial-blue/0 group-hover:bg-industrial-blue/60 transition-all duration-300 flex items-end p-8">
+<span class="text-white font-headline-md opacity-0 group-hover:opacity-100 transition-opacity">Railway Coaches</span>
+</div>
+</div>
+<div class="relative group w-[450px] h-[500px] flex-shrink-0 structural-border">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="Massive yellow crane girders being fabricated in a high-tech steel plant. The girders are perfectly aligned, showing massive scale and engineering precision. The lighting is sharp, creating a professional B2B atmosphere with industrial textures and high-key illumination." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyE3YhCfsOc0cVUSkeZfDWKp_F463NNKOsiLxNpxyJlTk6IFs4601b7UiI4YFzYy3UmQ0ZZii6ANDS4_MNMgCu3-oxjXES3ooHN18H0oaAtCN51CXWe7iKQgSevm2Xcq7k3-AnpioGJbZ3eOfGn3HW5BV05-cf16YQVqKrAraSo2G5o1Mikc9tMWtyzK1H2jJ5BTBRP94tCBVpYD94Bgf-M8ufTAG7vK8k93_zquUZedxBT-hlEJrB"/>
+<div class="absolute inset-0 bg-industrial-blue/0 group-hover:bg-industrial-blue/60 transition-all duration-300 flex items-end p-8">
+<span class="text-white font-headline-md opacity-0 group-hover:opacity-100 transition-opacity">Crane Girders</span>
+</div>
+</div>
+<div class="relative group w-[450px] h-[500px] flex-shrink-0 structural-border">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="Intricate steel refinery structures with complex piping and support systems. The image is captured during the blue hour to emphasize the metallic surfaces and professional engineering. The architectural precision is highlighted through sharp focus and a minimalist industrial sky background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7nF8ygjwqiD1Q3jNuYhknP8mTUJ8ZnNutCNW-T1I95fsuQnrL4C0fZbaV3mF0r0JcJdx58XzjSuaAHML761yhe2yyYIXrn-QpR0N8IsQk78OWncJnNc6-GeA3BJSsKOSxbixHeuoOSzHQJnlwipgfdMRsDXpsLwtdAAhMAdYROLbGi7jREjrxajso2lGLcn-ONAavRKivcpruZmg6JL4LowaOJITeIsCndC6veVKl_5yoUW7Sl6Ef"/>
+<div class="absolute inset-0 bg-industrial-blue/0 group-hover:bg-industrial-blue/60 transition-all duration-300 flex items-end p-8">
+<span class="text-white font-headline-md opacity-0 group-hover:opacity-100 transition-opacity">Refinery Structures</span>
+</div>
+</div>
+</div>
+<!-- Group 2 (Repeat for infinite loop) -->
+<div class="flex gap-4 px-2">
+<div class="relative group w-[450px] h-[500px] flex-shrink-0 structural-border">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A wide angle photograph of a massive pre-engineered building steel frame under construction. The structure shows clean lines and precise engineering with a bright daylight sky in the background. The industrial atmosphere is professional and high-contrast, featuring deep blue shadows and metallic highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDs5unZ2Zbk0NfFg7ZqN4aTvDm4psayauHmbr71rfvwPs0tUrhcow8zi2cMV_QAZRdiaBqCLjx4l_02ZU9IrbcsLraXxMPDqFx_nC6EWeX41YoxPEdYYPa-OXTKgQHdDqWtgdx-ndBebAA8u8l0bI7VTZUIgnk9o1O4shm6RRfcRA1o70TaJKL_TDoYfS6MbL8mt18GAC2Kvt1-da7Xzn7rNyfa8_yosUU9hMU0jdQTsKUI4mikGmFQ"/>
+<div class="absolute inset-0 bg-industrial-blue/0 group-hover:bg-industrial-blue/60 transition-all duration-300 flex items-end p-8">
+<span class="text-white font-headline-md opacity-0 group-hover:opacity-100 transition-opacity">Solar Structures</span>
+</div>
+</div>
+<div class="relative group w-[450px] h-[500px] flex-shrink-0 structural-border">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="Steel structural components for a metro station under fabrication. The image features precision-cut beams and heavy-duty joints. The lighting is clean and professional, highlighting the reliability and strength of the materials in a modern urban construction context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWwjg5YC1EMiXJGmRbLI-pVwN_eEWcR7fPqRAXDp2aUsIpXK1nf1uXVbxNuVfMWnfOTBT5bOlEio_zqFjzbq1F8UPPABA0KQegb3KtPeaYpeejYHPSjEypLc0pUBxaAzisVMd3pduMzPX7bSKhdQFfmm_9s08SBqWSRQjmNfuf7-6JjYX3fPPzlA_JM23TxIyUa-CA3QrxK7jzYrpRpivjYnJ8bVw5UtzL60NLCf_ukHDcIjeCMvSM"/>
+<div class="absolute inset-0 bg-industrial-blue/0 group-hover:bg-industrial-blue/60 transition-all duration-300 flex items-end p-8">
+<span class="text-white font-headline-md opacity-0 group-hover:opacity-100 transition-opacity">Metro Components</span>
+</div>
+</div>
+<div class="relative group w-[450px] h-[500px] flex-shrink-0 structural-border">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="Fabrication of commercial vehicle chassis components in a high-capacity factory. The steel parts are meticulously arranged, showcasing industrial scale and technical excellence. High-contrast lighting emphasizes the durability and industrial-grade quality of the fabrication." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOkPBfVm82G72x9ks2bvwlKOLiIZknNd39X4N2vqHD-AW3hTFRvJmEp2HmZbpsIrrv8iG_tjNKNzmfJc6Fq1OZwefLeILxrk2pEV59YIneqkvO-lkZtmeFuRJMm6ri3SWoBuWBdO7AhmolE2_9b4LAl1HSc4yE5r65i7sKBZvPTXTS2HEI_EV9pUUZf-9IzhBO47rJcpnmi8AcSY26HxS-RyobURmN-I6HzS0TxT5EwJpWhodv02mv"/>
+<div class="absolute inset-0 bg-industrial-blue/0 group-hover:bg-industrial-blue/60 transition-all duration-300 flex items-end p-8">
+<span class="text-white font-headline-md opacity-0 group-hover:opacity-100 transition-opacity">Commercial Vehicles</span>
+</div>
+</div>
+<div class="relative group w-[450px] h-[500px] flex-shrink-0 structural-border">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="Massive yellow crane girders being fabricated in a high-tech steel plant. The girders are perfectly aligned, showing massive scale and engineering precision. The lighting is sharp, creating a professional B2B atmosphere with industrial textures and high-key illumination." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEy8sqGWsnY68qlTylmHmgZta9bkSRWb8cJcZhtXsQ-dnnaaFVCzDf-OvtoTRRUrYp6MoWj74xyFm4XLLgqMfJcYFZuP5XhtK4vJvQ2lOfqwk9ntMChEuFwR-XXGYLz8I-wo2KMdKzJhh8pkY1SscH3rZQ_xknOBIdIQcm-Lc-rWpF_2V4XvW05S8fSdgBcOyFC4I3ma5B49Ll1YSvv4kbsXDyUDO09PRChfF-SamKJ-QUq0Mp-zuV"/>
+<div class="absolute inset-0 bg-industrial-blue/0 group-hover:bg-industrial-blue/60 transition-all duration-300 flex items-end p-8">
+<span class="text-white font-headline-md opacity-0 group-hover:opacity-100 transition-opacity">Heavy Fabrication</span>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute top-0 left-0 w-full h-full pointer-events-none flex flex-col justify-center items-center">
+<div class="bg-white/90 p-8 structural-border blueprint-shadow text-center">
+<h1 class="font-display text-display uppercase leading-tight mb-2">Built to Last.</h1>
+<p class="font-label-md text-label-md tracking-widest text-secondary uppercase">Precision Engineering • Massive Scale • Absolute Integrity</p>
+</div>
+</div>
+</section>
+<!-- Industries We Serve Grid -->
+<section class="py-24 px-margin-desktop max-w-max-width mx-auto">
+<div class="flex justify-between items-end mb-16">
+<div>
+<span class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-4 block">Our Expertise</span>
+<h2 class="font-headline-lg text-headline-lg uppercase">Industries We Serve</h2>
+</div>
+<div class="w-1/3 h-px bg-near-black"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Sector Card 1 -->
+<div class="group relative h-96 structural-border overflow-hidden cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A modern industrial warehouse featuring pre-engineered steel frames. The image is crisp, showing architectural precision and large open spans. The lighting is bright and professional, emphasizing a clean and efficient workspace suitable for B2B stakeholders." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkjmURAE4RIFWXhtR5eRTlo-n_7O3BX-Fwn7fIWGUgJpbdIHi-PhrXH0Gx1E9EITcqQRj89-6KXKCrYdhJT_2l3wriVwKQMUQBiBLCPXbCvqJL_FgO29VVC0iphjiWdbkqvFQkhhg34z_Jlj4slb-nDgI8vZswlkv23NvIQ8zGCCGKkcHbd9P1MHZWDKao21IjtR0tZG8c4Fk7sy70ZFoF-ZNUxcQCkfkzp3e1DFBnLqEjFZbGlIvf"/>
+<div class="absolute inset-0 bg-industrial-blue/20 group-hover:bg-industrial-blue/80 transition-all duration-300 flex flex-col justify-end p-8">
+<h3 class="text-white font-headline-md uppercase mb-2">PEB Solutions</h3>
+<p class="text-white/0 group-hover:text-white/90 transition-all font-body-sm">Custom-designed warehouses and factories built for maximum durability.</p>
+</div>
+</div>
+<!-- Sector Card 2 -->
+<div class="group relative h-96 structural-border overflow-hidden cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Aerial view of a large-scale solar farm with precision-engineered steel support structures. The solar panels are perfectly aligned under a clear sky, highlighting sustainable energy infrastructure. The mood is optimistic and technologically advanced with a professional finish." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAk3JS-S5BM75wG38yLwJOjJmB_Vt7t7ipLFd0BXL2GzrEKwW_JUMEUmy_3DS7gD9phuf0xJE1TxeQuqsPNcPWWFF6KB6frKJCZ_avFIfFD1ix0JBTU4F2U7-ziJqiT9hbG-2RSFg443QrakM7p6s--RUM7OP6Ng99fanaSMq2rriPgLowwecBNQ8AZ5Qli9g-UzhmXB7jHhoBjmaMAgsGMGCPK46ih6eqkiyi9Kvi9rX0iarXwPWgx"/>
+<div class="absolute inset-0 bg-industrial-blue/20 group-hover:bg-industrial-blue/80 transition-all duration-300 flex flex-col justify-end p-8">
+<h3 class="text-white font-headline-md uppercase mb-2">Solar Energy</h3>
+<p class="text-white/0 group-hover:text-white/90 transition-all font-body-sm">Robust mounting structures for utility-scale solar power plants.</p>
+</div>
+</div>
+<!-- Sector Card 3 -->
+<div class="group relative h-96 structural-border overflow-hidden cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="High-quality fabricated steel components for metro rail infrastructure. The scene shows heavy-duty columns and girders in a modern transit setting. The lighting is clean and industrial, conveying safety and structural reliability for public infrastructure projects." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCu0GLlJRCIQcNb-ntNa53ChqTrjma6ZRTHn3gUXKhqA4oDBCcYePChNEV8KVI_mYYwinpAKtlVZsvsMkK04QUEFT0S_0epzqkVyWLeoj8uOrNYSZ4i7SpFMr6KALAp3Jgj7OKTOGIsox3B9RgKZ68qPFkS8F7Ym48zFe7GJDZniVHFWagPCv3eLEOpKkhkGM0Y5yt3xv1iO0hMh_gPMdYSFz0LenpIU6ZloeXs2yOyhOZMYr2Jcd9B"/>
+<div class="absolute inset-0 bg-industrial-blue/20 group-hover:bg-industrial-blue/80 transition-all duration-300 flex flex-col justify-end p-8">
+<h3 class="text-white font-headline-md uppercase mb-2">Metro &amp; Rail</h3>
+<p class="text-white/0 group-hover:text-white/90 transition-all font-body-sm">Precision components for national transport and urban mobility networks.</p>
+</div>
+</div>
+<!-- Sector Card 4 -->
+<div class="group relative h-96 structural-border overflow-hidden cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Detailed view of fabricated steel girders for an overhead industrial crane. The image highlights the heavy-duty joints and metallic texture of the steel. The atmosphere is focused and professional, showcasing manufacturing capability and industrial strength." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCU2VdFjTHSu45yu-Bsl2ys0s8pIKrYwpwloRDZK0ZzXU-peEr2IJ44MdLCl-bxq_BlrIWTmlc20Mk0vg-4YbsAGpduCEt3iCvIVAgTZ_qYhYrvJc0pvJvNP-khzhWDbDUHdmbRaJ2wJdEFcIaO5EJPCtZhDmNPLWLGSm8hFZl2dWxMpgstIfROKFFQvr2Kcttx4KUO4fO5zENq4GCHEI3ZNf6MvuU1KmJvg-iud-X5x9Y0mfD2TuTI"/>
+<div class="absolute inset-0 bg-industrial-blue/20 group-hover:bg-industrial-blue/80 transition-all duration-300 flex flex-col justify-end p-8">
+<h3 class="text-white font-headline-md uppercase mb-2">Crane Girders</h3>
+<p class="text-white/0 group-hover:text-white/90 transition-all font-body-sm">Heavy-duty overhead crane systems for industrial material handling.</p>
+</div>
+</div>
+<!-- Sector Card 5 -->
+<div class="group relative h-96 structural-border overflow-hidden cursor-pointer md:col-span-2">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="An expansive view of an oil refinery with complex steel fabrication structures, towers, and platforms. The blue hour lighting adds a professional, high-end technical feel. Every structural detail is sharp, emphasizing engineering complexity and safety standards." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7SkWZ5JmKxgSdkV-Xa3abwTZrZ4M3ozND0GuQcow57r32zClEZB3Q5hEpPHBYnvpB4g4jjYXCz7ou0rxii7iJ2RX72gpBtPBrotDtLt1flVz3YJLRtPb9Wi9CkeD63vFpJ9qo6mOyznoPiSKXMyUAPz-t0MzSJ82kuNGXe80xS5sCEhKFV1axqBDLWLEyH6_3b7n4m4S58NnC-a2WM691L0_BHokU9dcgSDrnBjw0tEpSU2nwzEP9"/>
+<div class="absolute inset-0 bg-industrial-blue/20 group-hover:bg-industrial-blue/80 transition-all duration-300 flex flex-col justify-end p-8">
+<h3 class="text-white font-headline-md uppercase mb-2">Refinery &amp; Process</h3>
+<p class="text-white/0 group-hover:text-white/90 transition-all font-body-sm">Specialized structures for oil &amp; gas and chemical processing units.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Capabilities Highlight Strip -->
+<section class="bg-surface-container-high py-16 border-y-2 border-near-black">
+<div class="px-margin-desktop max-w-max-width mx-auto flex flex-wrap justify-between items-center gap-12">
+<div class="flex items-center gap-6 group cursor-pointer">
+<div class="w-16 h-16 bg-white structural-border flex items-center justify-center blueprint-shadow group-hover:translate-x-1 group-hover:translate-y-1 group-hover:shadow-none transition-all">
+<span class="material-symbols-outlined text-industrial-blue text-3xl">cast</span>
+</div>
+<div>
+<h4 class="font-headline-sm uppercase">Shot Blasting</h4>
+<p class="font-body-sm text-on-surface-variant">Surface preparation to SA 2.5 standards.</p>
+</div>
+</div>
+<div class="flex items-center gap-6 group cursor-pointer">
+<div class="w-16 h-16 bg-white structural-border flex items-center justify-center blueprint-shadow group-hover:translate-x-1 group-hover:translate-y-1 group-hover:shadow-none transition-all">
+<span class="material-symbols-outlined text-industrial-blue text-3xl">format_paint</span>
+</div>
+<div>
+<h4 class="font-headline-sm uppercase">Auto Painting</h4>
+<p class="font-body-sm text-on-surface-variant">High-performance protective coatings.</p>
+</div>
+</div>
+<div class="flex items-center gap-6 group cursor-pointer">
+<div class="w-16 h-16 bg-white structural-border flex items-center justify-center blueprint-shadow group-hover:translate-x-1 group-hover:translate-y-1 group-hover:shadow-none transition-all">
+<span class="material-symbols-outlined text-industrial-blue text-3xl">precision_manufacturing</span>
+</div>
+<div>
+<h4 class="font-headline-sm uppercase">Fabrication</h4>
+<p class="font-body-sm text-on-surface-variant">CNC cutting and robotic welding.</p>
+</div>
+</div>
+<div class="flex items-center gap-6 group cursor-pointer">
+<div class="w-16 h-16 bg-white structural-border flex items-center justify-center blueprint-shadow group-hover:translate-x-1 group-hover:translate-y-1 group-hover:shadow-none transition-all">
+<span class="material-symbols-outlined text-industrial-blue text-3xl">engineering</span>
+</div>
+<div>
+<h4 class="font-headline-sm uppercase">Design &amp; Detailing</h4>
+<p class="font-body-sm text-on-surface-variant">TEKLA &amp; STAAD Pro integrated design.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust Section: Stats Bar -->
+<section class="py-24 px-margin-desktop max-w-max-width mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+<div class="p-10 border-r-0 md:border-r border-outline-variant">
+<span class="font-display text-display text-industrial-blue block mb-2">25+</span>
+<span class="font-label-md text-label-md uppercase tracking-widest">Years of Excellence</span>
+</div>
+<div class="p-10 border-r-0 md:border-r border-outline-variant">
+<span class="font-display text-display text-industrial-blue block mb-2">1,200+</span>
+<span class="font-label-md text-label-md uppercase tracking-widest">Projects Completed</span>
+</div>
+<div class="p-10">
+<span class="font-display text-display text-industrial-blue block mb-2">50k+</span>
+<span class="font-label-md text-label-md uppercase tracking-widest">Tons Annual Capacity</span>
+</div>
+</div>
+</section>
+<!-- Lead Gen CTA -->
+<section class="bg-near-black py-24 text-white">
+<div class="px-margin-desktop max-w-max-width mx-auto grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+<div>
+<h2 class="font-display text-headline-lg uppercase mb-8">Ready to start your next project?</h2>
+<p class="font-body-lg text-white/70 mb-12">Submit your technical drawings for a comprehensive engineering assessment and competitive quote. Our team of experts will review your specifications within 48 hours.</p>
+<div class="flex flex-col gap-6">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary-fixed">check_circle</span>
+<span class="font-body-md">Optimized Structural Weight Analysis</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary-fixed">check_circle</span>
+<span class="font-body-md">Compliance with International Building Codes</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary-fixed">check_circle</span>
+<span class="font-body-md">Detailed Material Specification Lists</span>
+</div>
+</div>
+</div>
+<div class="bg-white p-10 structural-border blueprint-shadow text-near-black">
+<h3 class="font-headline-sm uppercase mb-8">Quick Quote Request</h3>
+<form class="space-y-6">
+<div>
+<label class="block font-label-sm text-label-sm uppercase mb-2">Full Name</label>
+<input class="w-full structural-border px-4 py-3 focus:outline-none focus:border-industrial-blue focus:border-2" placeholder="John Doe" type="text"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm uppercase mb-2">Company Email</label>
+<input class="w-full structural-border px-4 py-3 focus:outline-none focus:border-industrial-blue focus:border-2" placeholder="john@company.com" type="email"/>
+</div>
+<div class="border-2 border-dashed border-outline-variant p-8 text-center cursor-pointer hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-4xl text-outline mb-2">upload_file</span>
+<p class="font-label-sm text-label-sm uppercase">Upload Technical Drawings (PDF/DWG)</p>
+<p class="text-xs text-outline-variant mt-1">Maximum file size: 25MB</p>
+</div>
+<button class="w-full bg-industrial-blue text-white py-4 font-label-md uppercase tracking-widest blueprint-shadow hover:brightness-110 transition-all">
+                            Submit for Engineering Review
+                        </button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-inverse-surface dark:bg-surface-container-lowest w-full py-16 border-t-4 border-secondary text-surface-bright dark:text-on-surface">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-max-width mx-auto">
+<div class="md:col-span-2">
+<span class="font-headline-sm text-headline-sm text-surface-bright mb-4 block uppercase font-bold">STEELFORCE PEB</span>
+<p class="font-body-sm text-surface-variant max-w-md mb-8">
+                    SteelForce Fabrication is a leader in precision-engineered pre-engineered buildings and heavy industrial structures. We combine decades of experience with cutting-edge technology to deliver excellence in every beam.
+                </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 structural-border flex items-center justify-center hover:bg-secondary transition-colors" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="w-10 h-10 structural-border flex items-center justify-center hover:bg-secondary transition-colors" href="#">
+<span class="material-symbols-outlined">alternate_email</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-label-md text-label-md uppercase tracking-widest mb-6 text-secondary-fixed">Navigation</h4>
+<ul class="space-y-4 font-body-sm">
+<li><a class="text-surface-variant hover:text-surface-bright underline decoration-secondary underline-offset-4 transition-opacity" href="#">Privacy Policy</a></li>
+<li><a class="text-surface-variant hover:text-surface-bright underline decoration-secondary underline-offset-4 transition-opacity" href="#">Terms of Service</a></li>
+<li><a class="text-surface-variant hover:text-surface-bright underline decoration-secondary underline-offset-4 transition-opacity" href="#">Site Map</a></li>
+<li><a class="text-surface-variant hover:text-surface-bright underline decoration-secondary underline-offset-4 transition-opacity" href="#">Careers</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md uppercase tracking-widest mb-6 text-secondary-fixed">Contact</h4>
+<p class="font-body-sm text-surface-variant mb-4">
+                    Industrial Park, Plot 24-B<br/>
+                    Steel fabrication Hub, IN 40001
+                </p>
+<p class="font-body-sm text-surface-variant">
+                    T: +91 (22) 2345 6789<br/>
+                    E: solutions@steelforcepeb.com
+                </p>
+</div>
+</div>
+<div class="mt-16 px-margin-desktop max-w-max-width mx-auto border-t border-outline/20 pt-8">
+<p class="font-body-sm text-body-sm text-surface-variant text-center md:text-left">
+                © 2024 SteelForce Fabrication. All rights reserved. Precision Engineering for Industrial Excellence.
+            </p>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for stats counting (mockup)
+        document.addEventListener('DOMContentLoaded', () => {
+            const stats = document.querySelectorAll('.font-display');
+            stats.forEach(stat => {
+                stat.addEventListener('mouseenter', () => {
+                    stat.classList.add('scale-110', 'transition-transform');
+                });
+                stat.addEventListener('mouseleave', () => {
+                    stat.classList.remove('scale-110');
+                });
+            });
+        });
+    </script>
+</body></html>
