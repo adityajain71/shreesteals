@@ -5,7 +5,7 @@ import { processCards, facilityHighlights, certifications, techSpecs } from "@/l
 
 export const metadata: Metadata = {
   title: "Manufacturing Capabilities",
-  description: "State-of-the-art steel fabrication with automatic blasting, industrial coating, CNC fabrication, and certified quality management.",
+  description: "Shree Steel Processors — state-of-the-art steel fabrication with automatic blasting, industrial coating, CNC fabrication, and certified quality management.",
 };
 
 export default function CapabilitiesPage() {
@@ -16,7 +16,7 @@ export default function CapabilitiesPage() {
         <span className="section-label">Precision Engineering & Fabrication</span>
         <h1 className="t-display" style={{ marginBottom: "32px" }}>Manufacturing Capabilities</h1>
         <p className="t-body-lg" style={{ color: "#444748", maxWidth: "640px" }}>
-          Our state-of-the-art facility is equipped with industrial-grade machinery and managed by expert engineers to deliver structural steel components that exceed global standards.
+          Our state-of-the-art 50,000 sq ft facility is equipped with industrial-grade machinery and managed by expert engineers to deliver structural steel components that exceed Indian and international standards.
         </p>
       </header>
 
@@ -109,10 +109,12 @@ export default function CapabilitiesPage() {
           Consult with our technical engineers to discuss your structural requirements and get a detailed quote for your fabrication needs.
         </p>
         <div className="dark-cta-buttons">
-          <Link href="/quote" className="btn-primary" style={{ textDecoration: "none", background: "#385f94" }}>
+          <Link href="/contact" className="btn-primary" style={{ textDecoration: "none", background: "#385f94" }}>
             Request Technical Quote
           </Link>
-          <button className="btn-secondary-outline">Download Brochure</button>
+          <Link href="/services" className="btn-secondary-outline" style={{ textDecoration: "none" }}>
+            Explore Services
+          </Link>
         </div>
       </section>
     </>

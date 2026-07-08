@@ -5,7 +5,7 @@ import { industrySectors } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Industries Served",
-  description: "SteelForce delivers precision-engineered PEB solutions across logistics, manufacturing, aviation, commercial, cold storage, sports, and more.",
+  description: "Shree Steel Processors delivers precision-engineered PEB and structural steel solutions across logistics, manufacturing, aviation, commercial, cold storage, sports, and more.",
 };
 
 export default function IndustriesPage() {
@@ -23,7 +23,7 @@ export default function IndustriesPage() {
               INDUSTRIES <br /><span style={{ color: "#d5e3ff" }}>SERVED.</span>
             </h1>
             <p className="t-body-lg" style={{ color: "#e5e2e1", maxWidth: "640px" }}>
-              SteelForce Fabrication delivers precision-engineered Pre-Engineered Buildings (PEB) across a diverse spectrum of sectors. Our structural solutions are designed to withstand the rigors of heavy industrial use while maintaining architectural flexibility and rapid deployment capabilities.
+              Shree Steel Processors delivers precision-engineered Pre-Engineered Buildings (PEB) and structural steel solutions across a diverse spectrum of sectors. Our structures are designed to withstand the rigors of heavy industrial use while maintaining architectural flexibility and rapid deployment capabilities.
             </p>
           </div>
           <div style={{ borderLeft: "2px solid #747878", paddingLeft: "32px", paddingBottom: "16px", flexShrink: 0 }}>
@@ -52,8 +52,8 @@ export default function IndustriesPage() {
                 <h3 className="bp-card-title">{sector.title}</h3>
                 <p className="bp-card-desc">{sector.description}</p>
               </div>
-              <Link href="/quote" className="bp-card-link">
-                LEARN MORE <span className="material-symbols-outlined">arrow_right_alt</span>
+              <Link href="/contact" className="bp-card-link">
+                ENQUIRE NOW <span className="material-symbols-outlined">arrow_right_alt</span>
               </Link>
             </div>
           </div>
@@ -73,14 +73,14 @@ export default function IndustriesPage() {
             </p>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "16px", minWidth: "280px", width: "100%" }}>
-            <Link href="/quote" className="btn-primary" style={{ textDecoration: "none", justifyContent: "center", background: "#0b3c6f" }}>
+            <Link href="/contact" className="btn-primary" style={{ textDecoration: "none", justifyContent: "center", background: "#0b3c6f" }}>
               <span className="material-symbols-outlined">email</span>
               Consult an Engineer
             </Link>
-            <button className="btn-dark-outline" style={{ justifyContent: "center" }}>
-              <span className="material-symbols-outlined">download</span>
-              Download Brochure
-            </button>
+            <Link href="/services" className="btn-dark-outline" style={{ justifyContent: "center", textDecoration: "none" }}>
+              <span className="material-symbols-outlined">engineering</span>
+              Explore Our Services
+            </Link>
           </div>
         </div>
       </section>

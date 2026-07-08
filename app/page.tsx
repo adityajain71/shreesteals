@@ -1,17 +1,18 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { marqueeImages, homeIndustries, capabilities } from "@/lib/data";
+import { marqueeImages, homeIndustries, capabilities, projects, siteConfig } from "@/lib/data";
+import GroupCompanies from "@/components/GroupCompanies";
 
 export const metadata: Metadata = {
-  title: "SteelForce PEB | Industrial Excellence & Fabrication",
-  description: "Built to last. Precision engineering at massive scale with absolute integrity.",
+  title: "Shree Steel Processors | Precision Steel Fabrication & PEB Solutions",
+  description: "Shree Steel Processors — precision steel fabrication, PEB manufacturing, solar mounting structures, crane girders, and industrial structural solutions across India.",
 };
 
 export default function HomePage() {
   return (
     <>
-      {/* ── Hero: Horizontal Marquee ───────────────────────────────────── */}
+      {/* ── Hero: Horizontal Marquee (Force Rebuild) ───────────────────── */}
       <section className="hero-section">
         <div className="marquee-track animate-marquee">
           {[...marqueeImages, ...marqueeImages].map((img, i) => (
@@ -83,9 +84,9 @@ export default function HomePage() {
       <div className="stats-section">
         <div className="stats-grid">
           {[
-            { value: "25+", label: "Years of Excellence" },
-            { value: "1,200+", label: "Projects Completed" },
-            { value: "50k+", label: "Tons Annual Capacity" },
+            { value: "19+", label: "Years of Excellence" },
+            { value: "500+", label: "Projects Completed" },
+            { value: "30k+", label: "Tons Annual Capacity" },
           ].map((stat, i) => (
             <div key={i} className="stat-item">
               <span className="stat-value">{stat.value}</span>
@@ -95,6 +96,43 @@ export default function HomePage() {
         </div>
       </div>
 
+      {/* ── Portfolio Teaser ──────────────────────────────────────────── */}
+      <section className="portfolio-teaser">
+        <div className="section-header-row">
+          <div>
+            <span className="section-label">Our Track Record</span>
+            <h2 className="t-headline-lg section-heading-inline">Featured Projects</h2>
+          </div>
+          <div className="section-divider-line" />
+        </div>
+        <div className="portfolio-teaser-grid">
+          {projects.slice(0, 3).map((project) => (
+            <div key={project.id} className="portfolio-teaser-card">
+              <div className="portfolio-teaser-img">
+                <Image src={project.image} alt={project.title} fill className="object-cover" unoptimized />
+                <div className="portfolio-teaser-badge">{project.service}</div>
+              </div>
+              <div className="portfolio-teaser-body">
+                <h3 className="portfolio-teaser-title">{project.title}</h3>
+                <p className="portfolio-teaser-meta">
+                  <span className="material-symbols-outlined" style={{ fontSize: "16px" }}>location_on</span>
+                  {project.location} &nbsp;·&nbsp; {project.tonnage}
+                </p>
+                <p className="portfolio-teaser-desc">{project.description}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+        <div className="view-all-row">
+          <Link href="/portfolio" className="view-all-link">
+            View All Projects <span className="material-symbols-outlined">arrow_right_alt</span>
+          </Link>
+        </div>
+      </section>
+
+      {/* ── Group of Companies ─────────────────────────────────────────── */}
+      <GroupCompanies />
+
       {/* ── Lead Gen CTA ──────────────────────────────────────────────── */}
       <section className="cta-section">
         <div className="cta-inner">
@@ -103,9 +141,9 @@ export default function HomePage() {
               Ready to start your next project?
             </h2>
             <p className="t-body-lg cta-desc">
-              Submit your technical drawings for a comprehensive engineering assessment and competitive quote. Our team reviews specifications within 48 hours.
+              Submit your project requirements for a comprehensive engineering assessment and competitive quote. Our team reviews specifications within 48 hours.
             </p>
-            {["Optimized Structural Weight Analysis", "Compliance with International Building Codes", "Detailed Material Specification Lists"].map((item) => (
+            {["Optimized Structural Weight Analysis", "Compliance with Indian & International Codes", "Detailed Material Specification Lists"].map((item) => (
               <div key={item} className="cta-check-item">
                 <span className="material-symbols-outlined">check_circle</span>
                 <span className="t-body-md">{item}</span>
@@ -113,23 +151,23 @@ export default function HomePage() {
             ))}
           </div>
           <div className="cta-form-card">
-            <h3 className="t-headline-sm cta-form-heading">Quick Quote Request</h3>
+            <h3 className="t-headline-sm cta-form-heading">Quick Enquiry</h3>
             <div className="space-y-6">
               <div>
                 <label className="form-label">Full Name</label>
-                <input type="text" placeholder="John Doe" className="form-input" />
+                <input type="text" placeholder="Your Name" className="form-input" />
               </div>
               <div>
                 <label className="form-label">Company Email</label>
-                <input type="email" placeholder="john@company.com" className="form-input" />
+                <input type="email" placeholder="you@company.com" className="form-input" />
               </div>
               <div className="drop-zone">
                 <span className="material-symbols-outlined drop-zone-icon">upload_file</span>
                 <p className="t-label-sm drop-zone-text">Upload Technical Drawings (PDF/DWG)</p>
                 <p className="drop-zone-hint">Maximum file size: 25MB</p>
               </div>
-              <Link href="/quote" className="btn-primary btn-full-w">
-                Submit for Engineering Review
+              <Link href="/contact" className="btn-primary btn-full-w">
+                Submit Enquiry
               </Link>
             </div>
           </div>
